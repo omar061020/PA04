@@ -1,0 +1,38 @@
+
+.articulo{
+    border: 1px solid black;
+    display: grid;
+            grid-template-areas: "sup sup sup" 
+                                "cen cen1 cen2";
+            grid-template-columns: 2fr 2fr 2fr;
+            gap: 10px;
+}
+.titulo{
+    grid-area: sup;
+    animation-name: mianimacion;
+    animation-duration: 3s;
+    animation-iteration-count:infinite;
+}
+@keyframes mianimacion{
+            from{
+                margin-left:0;
+                color:blue;
+            }
+            to{
+               margin-left:200px;
+                color:white;
+            }
+        }
+.cuadro1{
+    grid-area: cen;
+    
+}
+.caudro2{
+    grid-area: cen1;
+}
+.cuadro3{
+    grid-area: cen2;
+}
+h3{
+    color: white;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PA04 Diseño web</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="shortcut icon" href="img/avion.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+    
+    
+    <style>  
+        .container{
+            display: grid;
+            grid-template-areas: "sup sup sup"
+                                "cen cen cen"
+                                "inf inf inf";
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        }
+        .slider{
+            grid-area: sup;
+        }
+        
+        article{
+            background: linear-gradient(to right, rgb(102, 209, 241), #00ffea, rgb(133, 105, 160));
+            grid-area: cen;
+            
+        }
+        article h1{
+            text-align: center;
+        }
+        article div{
+            border: 1px solid black;
+            background-color: white;
+            height: 85%;                       
+            width: 85%;
+            padding: 20px;
+            text-align: center;            
+            margin: auto;
+        }
+        article h2{
+            text-align: left;
+        }
+        p{
+            text-align: left;
+        }
+        form{
+            text-align: left;
+        }
+        .btn{
+            background-color: rgba(45, 32, 224, 0.959);
+            color: white;
+        }
+        footer{
+            text-align: center;
+            grid-area: inf;
+            background-color: black;
+        }           
+        .redes a i{
+            color: skyblue;
+            padding: 10px;
+
+        }        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="slider">
+            <div><img src="https://picsum.photos/id/11/700/700"   alt="imagen1"></div>
+            <div><img src="https://picsum.photos/id/12/700/700"   alt="imagen2"></div>
+            <div><img src="https://picsum.photos/id/10/700/700"   alt="imagen3"></div>
+        </header>
+        <article class="articulo">
+            <h1 class="titulo">Descubre el  mundo con nosotros</h1>
+            <div class="cuadro1">
+                <h2><strong>Destinos</strong></h2>
+                <p>paris, la ciudad del amor, ofrece monumentos iconicos, exquisita gastronomia y un ambiente inolvidable que enamora a cada visitante.</p>
+                <img src="img/cuadro1.jpeg" alt="cuadro1">
+            </div>
+            <div class="cuadro2">
+                <h2><strong>Experiencia</strong></h2>
+                <p>Las maldivas son el destino perfecto para quienes buscan playa paradiciacas, aguas cristalinas y una Experiencia de relajacion total.</p>
+                <img src="img/cuadro2.jpeg" alt="cuadro2">
+            </div>
+            <div class="cuadro3">
+                <h2><strong>Registrate</strong></h2>
+                <form action="get" name="formulario">
+                        <label>Nombre:</label><br>
+                        <input type="text" size="30" maxlength="20"><br><br>
+                        <label>Email:</label><br>
+                        <input type="email" name="Correo"><br><br>
+                        <input class="btn" type="submit" value="Registrate">
+                    </form>
+            </div>
+        </article>
+        <footer class="pie">
+            <div class="pie1">
+                <h3>© 2025 ExploraMundo - Agencia de Viajes</h3>
+                <h3>Dirección: calle ficticia 123, ciudad Ejemplo</h3>
+            </div>
+            <div class="redes">
+                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </footer>
+    </div>
+    ;
+    <script>
+        $(document).ready(function(){
+            $('.slider').bxSlider({
+                auto: true,
+                pause: 3000,
+                                
+            })
+        })
+    </script>
+</body>
+</html>
